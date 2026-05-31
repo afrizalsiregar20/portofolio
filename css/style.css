@@ -771,4 +771,76 @@ header{
 
         font-size:2.5rem;
     }
+
+   /* ==========================================
+   MOBILE MENU
+========================================== */
+
+.nav-links.show{
+
+    display:flex;
+
+    flex-direction:column;
+
+    position:absolute;
+
+    top:100%;
+
+    left:0;
+
+    width:100%;
+
+    background:#080808;
+
+    border-top:1px solid #222;
+
+    padding:2rem;
+}
+
+/* ==========================================
+   ACTIVE NAV
+========================================== */
+
+.nav-links a.active{
+
+    color:#ffffff;
+}
+
+/* ==========================================
+   HEADER SCROLL
+========================================== */
+
+header.scrolled{
+
+    background:rgba(8,8,8,.98);
+
+    backdrop-filter:blur(10px);
+}
+
+/* ==========================================
+   REVEAL EFFECT
+========================================== */
+
+.section,
+.work-card,
+.skill-group,
+.art-thumb,
+.commission-info{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+}
+
+.revealed{
+
+    opacity:1 !important;
+
+    transform:translateY(0) !important;
+}
+
 }
