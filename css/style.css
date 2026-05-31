@@ -1,0 +1,616 @@
+/* ==================================================
+   GOOGLE FONT
+================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+
+/* ==================================================
+   RESET
+================================================== */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f8f6;
+    color: #111;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+/* ==================================================
+   GLOBAL
+================================================== */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 7rem 2rem;
+}
+
+.section-header {
+    margin-bottom: 4rem;
+}
+
+.eyebrow {
+    display: inline-block;
+    font-size: .8rem;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: #777;
+    margin-bottom: .8rem;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+}
+
+h2 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    line-height: 1;
+    margin-bottom: 1rem;
+}
+
+h2 em {
+    font-style: italic;
+    font-weight: 500;
+}
+
+.section-sub {
+    max-width: 650px;
+    color: #666;
+}
+
+/* ==================================================
+   NAVBAR
+================================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    backdrop-filter: blur(18px);
+    background: rgba(248,248,246,.7);
+    border-bottom: 1px solid rgba(0,0,0,.06);
+}
+
+.nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 1.2rem 2rem;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    opacity: .6;
+}
+
+.nav-cta {
+    border: 1px solid #111;
+    padding: .7rem 1rem;
+    border-radius: 999px;
+}
+
+.nav-toggle {
+    display: none;
+}
+
+/* ==================================================
+   HERO
+================================================== */
+
+.section-hero {
+    min-height: 100vh;
+
+    max-width: 1200px;
+    margin: auto;
+    padding: 7rem 2rem;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+}
+
+.hero-heading {
+    font-size: clamp(4rem, 9vw, 8rem);
+    line-height: .9;
+    margin: 1rem 0 2rem;
+}
+
+.hero-heading em {
+    font-style: italic;
+    font-weight: 500;
+}
+
+.hero-bio {
+    max-width: 560px;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 1rem 1.6rem;
+    border-radius: 999px;
+
+    transition: .3s;
+}
+
+.btn-primary {
+    background: #111;
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid #111;
+}
+
+.btn-outline:hover {
+    background: #111;
+    color: white;
+}
+
+/* ==================================================
+   HERO VISUAL
+================================================== */
+
+.hero-visual {
+    position: relative;
+}
+
+.avatar-placeholder {
+    aspect-ratio: 1/1;
+
+    border-radius: 40px;
+
+    background:
+        radial-gradient(circle at top,
+            rgba(255,255,255,.9),
+            rgba(235,235,235,.9));
+
+    border: 1px solid rgba(0,0,0,.08);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #777;
+
+    box-shadow:
+        0 40px 80px rgba(0,0,0,.08);
+}
+
+.hero-badge {
+    position: absolute;
+
+    background: rgba(255,255,255,.8);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(0,0,0,.08);
+
+    padding: .8rem 1rem;
+    border-radius: 999px;
+
+    box-shadow: 0 15px 30px rgba(0,0,0,.05);
+}
+
+.hero-badge--dev {
+    top: 15%;
+    left: -20px;
+}
+
+.hero-badge--art {
+    bottom: 15%;
+    right: -20px;
+}
+
+/* ==================================================
+   STATS
+================================================== */
+
+.hero-stats {
+    display: flex;
+    gap: 3rem;
+}
+
+.stat-num {
+    display: block;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.stat-label {
+    color: #777;
+}
+
+/* ==================================================
+   WORK GRID
+================================================== */
+
+.work-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(330px,1fr));
+    gap: 2rem;
+}
+
+.work-card {
+    background: white;
+
+    border: 1px solid rgba(0,0,0,.06);
+
+    border-radius: 28px;
+    overflow: hidden;
+
+    transition: .4s;
+}
+
+.work-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.08);
+}
+
+.work-thumb {
+    height: 230px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #777;
+}
+
+.work-thumb--dev {
+    background:
+        linear-gradient(135deg,#ececec,#f9f9f9);
+}
+
+.work-thumb--art {
+    background:
+        linear-gradient(135deg,#e5e5e5,#fdfdfd);
+}
+
+.work-body {
+    padding: 1.7rem;
+}
+
+.work-title {
+    font-size: 1.8rem;
+    margin-bottom: .8rem;
+}
+
+.work-desc {
+    color: #666;
+}
+
+.work-type {
+    display: inline-block;
+    margin-bottom: 1rem;
+    font-size: .8rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.work-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .7rem;
+    margin-top: 1.5rem;
+}
+
+.tag {
+    border: 1px solid rgba(0,0,0,.1);
+    padding: .5rem .8rem;
+    border-radius: 999px;
+    font-size: .8rem;
+}
+
+.work-links {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.work-link:hover {
+    opacity: .6;
+}
+
+/* ==================================================
+   FILTER
+================================================== */
+
+.filter-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.filter-btn {
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+
+    padding: .8rem 1.2rem;
+    border-radius: 999px;
+}
+
+.filter-btn.active {
+    background: #111;
+    color: white;
+}
+
+/* ==================================================
+   SKILLS
+================================================== */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 3rem;
+}
+
+.skill-group {
+    background: white;
+
+    padding: 2rem;
+
+    border-radius: 28px;
+    border: 1px solid rgba(0,0,0,.06);
+
+    margin-bottom: 2rem;
+}
+
+.skill-group-title {
+    margin-bottom: 1rem;
+    font-size: 1.7rem;
+}
+
+.skill-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .8rem;
+}
+
+.skill-pill {
+    padding: .6rem 1rem;
+    border-radius: 999px;
+    border: 1px solid rgba(0,0,0,.1);
+}
+
+.skill-pill--learning {
+    opacity: .7;
+}
+
+/* ==================================================
+   ART
+================================================== */
+
+.art-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+.art-gallery {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1rem;
+}
+
+.art-thumb {
+    aspect-ratio: 1;
+    border-radius: 24px;
+
+    background:
+        linear-gradient(135deg,#ececec,#fafafa);
+
+    display: flex;
+    align-items: flex-end;
+
+    padding: 1rem;
+}
+
+.art-thumb-label {
+    font-size: .9rem;
+}
+
+.commission-info {
+    background: white;
+
+    padding: 2rem;
+    border-radius: 28px;
+
+    border: 1px solid rgba(0,0,0,.06);
+}
+
+.commission-status {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    margin-bottom: 1rem;
+}
+
+.status-indicator {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.status-open {
+    background: black;
+}
+
+.socials {
+    margin-top: 2rem;
+}
+
+.social-link {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 1rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* ==================================================
+   CONTACT
+================================================== */
+
+.section-contact {
+    padding-top: 0;
+}
+
+.contact-inner {
+    max-width: 900px;
+    margin: auto;
+
+    text-align: center;
+
+    padding: 5rem 2rem;
+
+    border-radius: 40px;
+
+    background: white;
+
+    border: 1px solid rgba(0,0,0,.06);
+}
+
+.contact-sub {
+    max-width: 650px;
+    margin: 1rem auto 2rem;
+    color: #666;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* ==================================================
+   FOOTER
+================================================== */
+
+.footer {
+    text-align: center;
+    padding: 3rem 2rem;
+    color: #777;
+}
+
+/* ==================================================
+   MOBILE
+================================================== */
+
+@media (max-width: 900px) {
+
+    .section-hero,
+    .skills-grid,
+    .art-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-heading {
+        font-size: 4rem;
+    }
+
+    .hero-stats {
+        flex-wrap: wrap;
+    }
+
+    .art-gallery {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-toggle {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        background: none;
+        border: none;
+    }
+
+    .nav-toggle span {
+        width: 24px;
+        height: 2px;
+        background: #111;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .art-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-heading {
+        font-size: 3rem;
+    }
+
+    h2 {
+        font-size: 2.5rem;
+    }
+}

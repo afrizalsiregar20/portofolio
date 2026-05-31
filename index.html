@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Afrizal Siregar — Portofolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAV
+  ============================================================ -->
+  <header>
+    <nav class="nav">
+      <a href="#hero" class="nav-logo">Afrizal Siregar</a>
+
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#art">Art</a></li>
+        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <main>
+    <section id="hero" class="section-hero">
+      <div class="hero-content">
+
+        <span class="eyebrow">Creative Developer & Digital Artist</span>
+
+        <h1 class="hero-heading">
+          I build things<br>
+          and <em>draw stuff</em>
+        </h1>
+
+        <p class="hero-bio">
+          Fullstack developer (PHP · Laravel · CodeIgniter) with an artist's eye.
+          I make web apps that work and illustrations that feel alive —
+          character art, chibis, and fanart.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">See my work</a>
+          <a href="#art" class="btn btn-outline">Commission info</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">8+</span>
+            <span class="stat-label">Dev projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">50+</span>
+            <span class="stat-label">Art pieces</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">12</span>
+            <span class="stat-label">Commissions done</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!--
+        Visual
+      -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="avatar-placeholder">
+          [avatar / ilustrasi diri]
+        </div>
+        <span class="hero-badge hero-badge--dev">PHP · Laravel</span>
+        <span class="hero-badge hero-badge--art">Digital Art ✦</span>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         WORK
+    ============================================================ -->
+    <section id="work" class="section">
+      <div class="section-header">
+        <span class="eyebrow">Selected work</span>
+        <h2>Things I've <em>made</em></h2>
+        <p class="section-sub">Dev projects and art pieces — filter by what you need.</p>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="Filter work">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="dev">Dev projects</button>
+        <button class="filter-btn" data-filter="art">Art pieces</button>
+      </div>
+
+      <div class="work-grid" id="workGrid">
+
+        <!-- DEV CARD 1 -->
+        <article class="work-card" data-type="dev">
+          <div class="work-thumb work-thumb--dev">
+            [project screenshot / preview]
+          </div>
+          <div class="work-body">
+            <span class="work-type work-type--dev">Dev</span>
+            <h3 class="work-title">Toko Online Nusantara</h3>
+            <p class="work-desc">
+              E-commerce platform for local crafts. Built with Laravel + MySQL,
+              features product management, cart, and simple payment flow.
+            </p>
+            <ul class="work-tags" role="list">
+              <li class="tag">Laravel</li>
+              <li class="tag">MySQL</li>
+              <li class="tag">Blade</li>
+            </ul>
+            <div class="work-links">
+              <a href="#" class="work-link" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="#" class="work-link" target="_blank" rel="noopener">Live demo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- DEV CARD 2 -->
+        <article class="work-card" data-type="dev">
+          <div class="work-thumb work-thumb--dev">
+            [project screenshot / preview]
+          </div>
+          <div class="work-body">
+            <span class="work-type work-type--dev">Dev</span>
+            <h3 class="work-title">Sistem Inventori Sekolah</h3>
+            <p class="work-desc">
+              School asset management system. Tracks borrowing records and
+              generates reports. Built with CodeIgniter 4.
+            </p>
+            <ul class="work-tags" role="list">
+              <li class="tag">CodeIgniter 4</li>
+              <li class="tag">PHP</li>
+              <li class="tag">Bootstrap</li>
+            </ul>
+            <div class="work-links">
+              <a href="#" class="work-link" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- DEV CARD 3 -->
+        <article class="work-card" data-type="dev">
+          <div class="work-thumb work-thumb--dev">
+            [project screenshot / preview]
+          </div>
+          <div class="work-body">
+            <span class="work-type work-type--dev">Dev</span>
+            <h3 class="work-title">Mini Blog CMS</h3>
+            <p class="work-desc">
+              Simple blog engine with PHP native. Supports markdown, tags,
+              and an admin panel — no framework required.
+            </p>
+            <ul class="work-tags" role="list">
+              <li class="tag">PHP Native</li>
+              <li class="tag">SQLite</li>
+              <li class="tag">CSS</li>
+            </ul>
+            <div class="work-links">
+              <a href="#" class="work-link" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="#" class="work-link" target="_blank" rel="noopener">Live demo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ART CARD 1 -->
+        <article class="work-card" data-type="art">
+          <div class="work-thumb work-thumb--art">
+            [art thumbnail]
+          </div>
+          <div class="work-body">
+            <span class="work-type work-type--art">Art</span>
+            <h3 class="work-title">Sakura OC — Spring Ver.</h3>
+            <p class="work-desc">
+              Original character in semi-chibi style with spring theme.
+              Soft lineart, pastel palette.
+            </p>
+            <ul class="work-tags" role="list">
+              <li class="tag">OC</li>
+              <li class="tag">Chibi</li>
+              <li class="tag">Clip Studio</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- ART CARD 2 -->
+        <article class="work-card" data-type="art">
+          <div class="work-thumb work-thumb--art">
+            [art thumbnail]
+          </div>
+          <div class="work-body">
+            <span class="work-type work-type--art">Art</span>
+            <h3 class="work-title">Genshin Fanart — Hu Tao</h3>
+            <p class="work-desc">
+              Full illustration with detailed background and dynamic pose.
+            </p>
+            <ul class="work-tags" role="list">
+              <li class="tag">Fanart</li>
+              <li class="tag">Character</li>
+              <li class="tag">Procreate</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- ART CARD 3 -->
+        <article class="work-card" data-type="art">
+          <div class="work-thumb work-thumb--art">
+            [art thumbnail]
+          </div>
+          <div class="work-body">
+            <span class="work-type work-type--art">Art</span>
+            <h3 class="work-title">Chibi Commission — Neko Set</h3>
+            <p class="work-desc">
+              Set of 3 chibi character commissions with neko theme.
+              Full color with simple shading.
+            </p>
+            <ul class="work-tags" role="list">
+              <li class="tag">Commission</li>
+              <li class="tag">Chibi</li>
+              <li class="tag">Set</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SKILLS
+    ============================================================ -->
+    <section id="skills" class="section">
+      <div class="section-header">
+        <span class="eyebrow">Skill set</span>
+        <h2>What I work <em>with</em></h2>
+        <p class="section-sub">Tech stack on the dev side, tools and style on the art side.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- DEV SIDE -->
+        <div class="skills-column">
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Backend & Framework</h3>
+            <ul class="skill-pills" role="list">
+              <li class="skill-pill">PHP Native</li>
+              <li class="skill-pill">Laravel</li>
+              <li class="skill-pill">CodeIgniter 4</li>
+              <li class="skill-pill">MySQL</li>
+              <li class="skill-pill">REST API</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Frontend</h3>
+            <ul class="skill-pills" role="list">
+              <li class="skill-pill">HTML & CSS</li>
+              <li class="skill-pill">JavaScript</li>
+              <li class="skill-pill">Bootstrap</li>
+              <li class="skill-pill">Tailwind CSS</li>
+              <li class="skill-pill">Blade Template</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Tools & Workflow</h3>
+            <ul class="skill-pills" role="list">
+              <li class="skill-pill">Git & GitHub</li>
+              <li class="skill-pill">VS Code</li>
+              <li class="skill-pill">Postman</li>
+              <li class="skill-pill">XAMPP</li>
+              <li class="skill-pill skill-pill--learning">React (learning)</li>
+              <li class="skill-pill skill-pill--learning">Vue.js (learning)</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- ART SIDE -->
+        <div class="skills-column">
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Art style</h3>
+            <ul class="skill-pills" role="list">
+              <li class="skill-pill">Character illustration</li>
+              <li class="skill-pill">Chibi / cute style</li>
+              <li class="skill-pill">Fanart</li>
+              <li class="skill-pill">Soft lineart</li>
+              <li class="skill-pill">Pastel coloring</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Art tools</h3>
+            <ul class="skill-pills" role="list">
+              <li class="skill-pill">Clip Studio Paint</li>
+              <li class="skill-pill">Procreate</li>
+              <li class="skill-pill">Ibis Paint</li>
+              <li class="skill-pill">Photoshop</li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         ART & COMMISSION
+    ============================================================ -->
+    <section id="art" class="section">
+      <div class="section-header">
+        <span class="eyebrow">Art & commission</span>
+        <h2>The <em>art</em> side</h2>
+        <p class="section-sub">
+          Character illustration, chibi, and fanart.
+          Commission details are on my socials — DM to order.
+        </p>
+      </div>
+
+      <div class="art-layout">
+
+        <!-- Galeri thumbnail -->
+        <div class="art-gallery">
+          <div class="art-thumb">
+            <span class="art-thumb-label">Sakura OC</span>
+          </div>
+          <div class="art-thumb">
+            <span class="art-thumb-label">Hu Tao Fanart</span>
+          </div>
+          <div class="art-thumb">
+            <span class="art-thumb-label">Neko Chibi</span>
+          </div>
+          <div class="art-thumb">
+            <span class="art-thumb-label">Night OC</span>
+          </div>
+          <div class="art-thumb">
+            <span class="art-thumb-label">Butterfly Char.</span>
+          </div>
+          <div class="art-thumb">
+            <span class="art-thumb-label">Fanart WIP</span>
+          </div>
+        </div>
+
+        <!-- Info commission -->
+        <div class="commission-info">
+
+          <div class="commission-status">
+            <span class="status-indicator status-open"></span>
+            Open for commission
+          </div>
+
+          <p class="commission-desc">
+            I draw character illustrations, chibis, and fanart.
+            Full pricing, TOS, and available slots are on my social media.
+            Feel free to DM me to order or ask questions!
+          </p>
+
+          <nav class="socials" aria-label="Social media links">
+            <a href="https://twitter.com/yourhandle" class="social-link" target="_blank" rel="noopener">
+              <span class="social-platform">Twitter / X</span>
+              <span class="social-handle">@yourhandle</span>
+              <span class="social-arrow">↗</span>
+            </a>
+            <a href="https://instagram.com/yourhandle" class="social-link" target="_blank" rel="noopener">
+              <span class="social-platform">Instagram</span>
+              <span class="social-handle">@your.handle</span>
+              <span class="social-arrow">↗</span>
+            </a>
+            <a href="https://linktr.ee/yourhandle" class="social-link" target="_blank" rel="noopener">
+              <span class="social-platform">Linktree</span>
+              <span class="social-handle">linktr.ee/yourhandle</span>
+              <span class="social-arrow">↗</span>
+            </a>
+          </nav>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         CONTACT
+    ============================================================ -->
+    <section id="contact" class="section section-contact">
+      <div class="contact-inner">
+        <span class="eyebrow">Get in touch</span>
+        <h2>Let's work <em>together</em></h2>
+        <p class="contact-sub">
+          Whether it's a web app, a UI that needs an artist's touch,
+          or a character commission — I'd love to hear from you.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:your@email.com" class="btn btn-primary">your@email.com</a>
+          <a href="https://github.com/yourusername" class="btn btn-outline" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="#art" class="btn btn-outline">Commission ↗</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <p>© 2025 Your Name — Creative Developer & Digital Artist</p>
+    <p>Built from scratch · Hosted on <a href="https://pages.github.com" target="_blank" rel="noopener">GitHub Pages</a></p>
+  </footer>
+
+</body>
+</html>
